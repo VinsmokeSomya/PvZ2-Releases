@@ -1,7 +1,7 @@
 game=AltverZ
-version=1.0.0
-setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.0/PvZ2-AltverZ-1.8.4b-1.0.0-Windows-x64-Setup.exe
-size=38449042
-sha256=a8fa0b474c5ea8b3f059c2cea0b6381e1ff65e1d6282b68756f13c11f5483c13
-notes=The First Release.
-signature=e26662ae562b53d0320be6bc7041efec7186f31d77afbf4d2014d0d8534823bc94b2b0592c7f131ca3875bfdd8420c720783a56d56866ef2001eb282434e8d26
+version=1.0.1
+setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.1/PvZ2-AltverZ-1.8.4b-1.0.1-Windows-x64-Setup.exe
+size=38452132
+sha256=a62689dc924a2079724821559fcc00308fa65bed3817007d3fdb04d327cf9b8c
+notes=The Cheat Window Shows What You Have and What You Get, and Refuses Wrong Amounts.
+signature=2b859e1a599b0f149266df6a86b3a8bd8a5b3dd36277e604d9968916e0655cfc7fdbb385c987814ce9b05c0b414e1b794d4084be2d0aee1b72adcde692eeb28a

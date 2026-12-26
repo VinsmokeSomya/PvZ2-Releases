@@ -1,7 +1,7 @@
 game=Reflourished
-version=1.0.0
-setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.0/PvZ2-Reflourished-1.5.0-1.0.0-Windows-x64-Setup.exe
-size=42175966
-sha256=351f402e1e4d682afada7dc595dd9c30600164bd12e06280dd1535a13eb225d9
-notes=The First Release.
-signature=3c897cfa2870d86c9f74110680a83231e06182226d5e4ebf5703b4cf5c0e087b863c4598bbb9f107953b7725a5b633fb3e7d0898088c266a10ee7a69e7ef850b
+version=1.0.1
+setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.1/PvZ2-Reflourished-1.5.0-1.0.1-Windows-x64-Setup.exe
+size=42180894
+sha256=9ccab055d2be127159ef7f447bfc87bd298a2c40e74c0fa23a286e61a080cf44
+notes=The Cheat Window Shows What You Have and What You Get, and Refuses Wrong Amounts.
+signature=1ce08480621e11cbcbd28f337a0a069589fd55e52a3f8d1ea343ffff511522ba63abdccf3db54360e5a6d16efd7c3ed444771fb8c871c0f48be1d3bed896f066
