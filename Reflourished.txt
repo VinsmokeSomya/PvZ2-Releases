@@ -1,7 +1,7 @@
 game=Reflourished
-version=1.0.4
-setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.4/PvZ2-Reflourished-1.5.0-1.0.4-Windows-x64-Setup.exe
-size=42180999
-sha256=2cdde0d2de4b3f3c106b29c1459469c2b6e23e020ce947bf06b8034bf25b8517
-notes=The Time Has AM and PM, the Loading Screen Shows the Thin Line, and Shift Brings the Launcher Back.
-signature=971f0fb14d24b4151a700489c8067d16e28f8579b10068e14cec86ba665994e527f90859b34eea83cf13860dccba5cca4e19d25e388cc51686af685f9df1bed4
+version=1.0.5
+setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.5/PvZ2-Reflourished-1.5.0-1.0.5-Windows-x64-Setup.exe
+size=42193990
+sha256=beacbc1250012d09f45a20d8b3573ad223c8272573f765f01c6a078f3c602766
+notes=The Cheat Window Can Give the 13 Plants of the Quests Too.
+signature=30fc2be0aac3e5293d4f0ab97d201a238008b5bf3631804c0f29bca2cb1b2dd913c61cf4d173b6c1f554f631ae71fa01b788554c9c377c0a29e68675b8eba1f1
