@@ -1,7 +1,7 @@
 game=Reflourished
-version=1.0.2
-setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.2/PvZ2-Reflourished-1.5.0-1.0.2-Windows-x64-Setup.exe
-size=42178954
-sha256=6588747c2118fdb4ef31140ed65260498caa27d13e9f685ab593b8a1ab4c4336
-notes=Skip the Base Game Shows Every World: What Is Skipped, and What Stays for You to Play.
-signature=e603569dc81b2d8db5d4e5c8fa0784dc94938939286917e24382a8adb9a04d3c210951e60bba61e4b4a5c2ff345a27f51bee4d9f2454f6ba184adcae866f1d20
+version=1.0.3
+setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.3/PvZ2-Reflourished-1.5.0-1.0.3-Windows-x64-Setup.exe
+size=42178519
+sha256=f3cfdda77ba2df344f84b03dbffdc99691bdee57f5091fc7a06e81bf83fb63c4
+notes=Both Games Can Be Installed or Updated at the Same Time.
+signature=5398adba452813887c6aa6c3eb6378bfbf6db14c756df4808a726ea928d92649aac7c1094e9624077b3c47dbaa82c33fe0f07a12da01da0c79564e1ca5762494
