@@ -1,7 +1,7 @@
 game=Reflourished
-version=1.0.3
-setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.3/PvZ2-Reflourished-1.5.0-1.0.3-Windows-x64-Setup.exe
-size=42178519
-sha256=f3cfdda77ba2df344f84b03dbffdc99691bdee57f5091fc7a06e81bf83fb63c4
-notes=Both Games Can Be Installed or Updated at the Same Time.
-signature=5398adba452813887c6aa6c3eb6378bfbf6db14c756df4808a726ea928d92649aac7c1094e9624077b3c47dbaa82c33fe0f07a12da01da0c79564e1ca5762494
+version=1.0.4
+setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.4/PvZ2-Reflourished-1.5.0-1.0.4-Windows-x64-Setup.exe
+size=42180999
+sha256=2cdde0d2de4b3f3c106b29c1459469c2b6e23e020ce947bf06b8034bf25b8517
+notes=The Time Has AM and PM, the Loading Screen Shows the Thin Line, and Shift Brings the Launcher Back.
+signature=971f0fb14d24b4151a700489c8067d16e28f8579b10068e14cec86ba665994e527f90859b34eea83cf13860dccba5cca4e19d25e388cc51686af685f9df1bed4
