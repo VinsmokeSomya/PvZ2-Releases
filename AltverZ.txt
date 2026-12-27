@@ -1,7 +1,7 @@
 game=AltverZ
-version=1.0.2
-setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.2/PvZ2-AltverZ-1.8.4b-1.0.2-Windows-x64-Setup.exe
-size=38452843
-sha256=8e91ffd8c7fcda57ef82eb262b407115adef096ac5a33342d91ae7c56e545671
-notes=Skip the Base Game Shows Every World: What Is Skipped, and What Stays for You to Play.
-signature=a45c17fa2df4b89ae6e12bb6e750a548a32409167bfdb01f06d94134d891c995232bb3b7a11428c4c403808bed9c2bab95fcb31d8d2b74515810980034fdaebd
+version=1.0.3
+setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.3/PvZ2-AltverZ-1.8.4b-1.0.3-Windows-x64-Setup.exe
+size=38452003
+sha256=f333c74e5fb7f8e628fab9db56532de6bc750ac322a43c1021419b38a70ed4fa
+notes=Both Games Can Be Installed or Updated at the Same Time.
+signature=631f05300cefdd22c1610672c7a3195e6d904fdc55034bcf50ddd497092271fa7e1e81944d2b385540edb52f7575d25201b9dbf8b4dda4fa024a07e719e6cc8f
