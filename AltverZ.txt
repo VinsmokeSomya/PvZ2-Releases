@@ -1,7 +1,7 @@
 game=AltverZ
-version=1.0.4
-setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.4/PvZ2-AltverZ-1.8.4b-1.0.4-Windows-x64-Setup.exe
-size=38455085
-sha256=68c16a520e64f333d84375cd1230933687e114b4a3dde913d291270fad114476
-notes=The Time Has AM and PM, the Loading Screen Shows the Thin Line, and Shift Brings the Launcher Back.
-signature=4255d004344583c8c60b838afd47eaa901395d692b77518873b7d92d59fe4443ee7c29a0682dbc59bcc29465acd56ab0118ca42d5c72a9913615b4357979399e
+version=1.0.5
+setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.5/PvZ2-AltverZ-1.8.4b-1.0.5-Windows-x64-Setup.exe
+size=38466007
+sha256=c82f13067bbb9553ca6740a03cecbae957c6ad178ff21c1a4667896d9ba00aec
+notes=The Cheat Window Can Win the Side Levels Too, with Their Plants.
+signature=9d4b4efb7bf027ba153fa5822beabb45533089af9fb2ce4e4723f3c67c7d1b02af91b8a58a3460cc762c696bb923ccd3fbd56cdf199b34548e8bf966c6447ef7
