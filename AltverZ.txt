@@ -1,7 +1,7 @@
 game=AltverZ
-version=1.0.3
-setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.3/PvZ2-AltverZ-1.8.4b-1.0.3-Windows-x64-Setup.exe
-size=38452003
-sha256=f333c74e5fb7f8e628fab9db56532de6bc750ac322a43c1021419b38a70ed4fa
-notes=Both Games Can Be Installed or Updated at the Same Time.
-signature=631f05300cefdd22c1610672c7a3195e6d904fdc55034bcf50ddd497092271fa7e1e81944d2b385540edb52f7575d25201b9dbf8b4dda4fa024a07e719e6cc8f
+version=1.0.4
+setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.4/PvZ2-AltverZ-1.8.4b-1.0.4-Windows-x64-Setup.exe
+size=38455085
+sha256=68c16a520e64f333d84375cd1230933687e114b4a3dde913d291270fad114476
+notes=The Time Has AM and PM, the Loading Screen Shows the Thin Line, and Shift Brings the Launcher Back.
+signature=4255d004344583c8c60b838afd47eaa901395d692b77518873b7d92d59fe4443ee7c29a0682dbc59bcc29465acd56ab0118ca42d5c72a9913615b4357979399e
