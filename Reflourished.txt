@@ -1,7 +1,7 @@
 game=Reflourished
-version=1.0.6
-setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.6/PvZ2-Reflourished-1.5.0-1.0.6-Windows-x64-Setup.exe
-size=42193672
-sha256=646f95040a10294d7d7811ac5163dac39700103e13f2fb816759d792cc8045dc
-notes=New Players Begin with Mouse + Esc to Pause, without Key Numbers. A Saved Choice Stays.
-signature=8d498c75b6f5e7fe7566b8bd0a883d78eb00154ecf275b6e61f75936e9bc9cc51c6d2ce7f4d087ede80c3056e281840ae94f5c1b2007120b6996968e87bcaf0c
+version=1.0.7
+setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.7/PvZ2-Reflourished-1.5.0-1.0.7-Windows-x64-Setup.exe
+size=42193858
+sha256=8c035364ac05dd71f741cf65ef86431d5ead653ddd5b2ce62f7680eed416a33b
+notes=The Lunar Rainbow Market Is in the Cheat Window Now, with Its 20 Levels and 3 Plants.
+signature=6de5d44aab0ece63fc753dca9675d759bd37207118f50432b7cf18dae6814965a3c88d547ca0425253c7c3baa6f9dd585dd05b0de302d618a304681cbb51fdb7
