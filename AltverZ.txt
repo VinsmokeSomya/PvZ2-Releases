@@ -1,7 +1,7 @@
 game=AltverZ
-version=1.0.6
-setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.6/PvZ2-AltverZ-1.8.4b-1.0.6-Windows-x64-Setup.exe
-size=38467818
-sha256=aa69a30c256728af61b6cbffaaf86d6a2da84c94391bb60e7b9ca90cf1159630
-notes=New Players Begin with Mouse + Esc to Pause, without Key Numbers. A Saved Choice Stays.
-signature=2a3103d65fe16efd543b2de1a0552933f8f0a33d2af2dd5e0b5ea54d203d699b15c2d15aeaeb5b4224ca7ac3b424b394a4e5eef7a3ea0a6d6a1eebc0cfbc3a2f
+version=1.0.7
+setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.7/PvZ2-AltverZ-1.8.4b-1.0.7-Windows-x64-Setup.exe
+size=38464840
+sha256=3b0a12adf72afc2b4720db2af8794956336d9f68a1987afb33fb47434d0ea8f4
+notes=The Same Game as 1.0.6. Only the Version Number Changes, to Match Reflourished.
+signature=b7265d9d0ef803cf80220a9a97bb6b6e888039b0568c0414e5f5e141f75e85a1e91edc9fb16e8a9cf45fc82be1740b8ec6ad9197fa9009f36a792f7a141b744c
