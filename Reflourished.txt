@@ -1,7 +1,7 @@
 game=Reflourished
-version=1.0.7
-setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.0.7/PvZ2-Reflourished-1.5.0-1.0.7-Windows-x64-Setup.exe
-size=42193858
-sha256=8c035364ac05dd71f741cf65ef86431d5ead653ddd5b2ce62f7680eed416a33b
-notes=The Lunar Rainbow Market Is in the Cheat Window Now, with Its 20 Levels and 3 Plants.
-signature=6de5d44aab0ece63fc753dca9675d759bd37207118f50432b7cf18dae6814965a3c88d547ca0425253c7c3baa6f9dd585dd05b0de302d618a304681cbb51fdb7
+version=1.1.0
+setup=https://github.com/VinsmokeSomya/PvZ2-Releases/releases/download/v1.1.0/PvZ2-Reflourished-1.5.0-1.1.0-Windows-x64-Setup.exe
+size=42198455
+sha256=b339201d220457b8e5ab65f7de5acb751ec8738e65fb001039b646ea8c001307
+notes=Travel Log's Tourist Trap Is in the Cheat Window, with Its 37 Levels and 29 Small Worlds.
+signature=8c229fd47c64c2bb34c56370a13adf85a8812ed49d68e212cf2a9c808dcfbe47a1295cc11f4b416e86124efb908209167159b7ec8683fcd05e1007a46ab97ede
